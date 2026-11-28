@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b55">
+<meta name="description" content="جامعتي - منصة تعليمية لتنظيم الكليات والتخصصات والسنوات والمواد والمراجع الدراسية.">
+<title>جامعتي | المنصة التعليمية</title>
+<style>
+:root{--navy:#102b55;--blue:#1769aa;--blue2:#2c8bc9;--gold:#d9ad55;--ink:#17263d;--muted:#68768b;--bg:#f3f7fc;--white:#fff;--line:#e4ebf4;--shadow:0 12px 35px rgba(16,43,85,.10);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}button,input,textarea,select{font:inherit}button{cursor:pointer}.container{width:min(1160px,92%);margin:auto}.site-header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;backdrop-filter:blur(12px)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--navy);font-size:24px;font-weight:800}.brand-mark{width:43px;height:43px;border-radius:14px;background:linear-gradient(135deg,var(--navy),var(--blue2));display:grid;place-items:center;color:white;font-size:23px;box-shadow:0 7px 16px #1769aa35}.nav-links{display:flex;align-items:center;gap:8px}.nav-links button,.text-btn{border:0;background:transparent;color:#43536b;padding:10px 15px;border-radius:12px;font-weight:700}.nav-links button:hover,.text-btn:hover{background:#edf4fc;color:var(--blue)}.nav-cta,.primary-btn{border:0;border-radius:13px;padding:12px 20px;color:white;font-weight:800;background:linear-gradient(135deg,var(--blue),var(--blue2));box-shadow:0 8px 18px #1769aa30}.nav-cta:hover,.primary-btn:hover{filter:brightness(1.06);transform:translateY(-1px)}.menu-toggle{display:none;border:0;background:#edf4fc;color:var(--navy);padding:9px 12px;border-radius:10px;font-size:22px}
+.hero{padding:58px 0 48px;background:radial-gradient(circle at 12% 15%,#dcecff 0,transparent 33%),linear-gradient(135deg,#f8fbff,#eaf3fc)}.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-weight:800;background:#e2f0ff;padding:7px 13px;border-radius:50px;font-size:13px}.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.25;color:var(--navy);margin:18px 0 12px}.hero h1 span{color:var(--blue)}.hero p{color:var(--muted);font-size:17px;max-width:560px;margin:0 0 25px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.secondary-btn{border:1px solid #cbd9e9;background:white;color:var(--navy);border-radius:13px;padding:11px 19px;font-weight:800}.hero-visual{min-height:330px;border-radius:28px;overflow:hidden;position:relative;background:linear-gradient(120deg,#102b55bb,#1769aa55),url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1200&q=85') center/cover;box-shadow:var(--shadow)}.hero-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0d2649a8,transparent 58%)}.visual-note{position:absolute;z-index:1;bottom:24px;right:25px;left:25px;color:white}.visual-note strong{display:block;font-size:22px}.visual-note small{opacity:.9}.floating-chip{position:absolute;z-index:2;top:22px;right:22px;background:#fff;color:var(--navy);padding:10px 15px;border-radius:14px;font-weight:800;box-shadow:var(--shadow)}
+.section{padding:55px 0}.section-head{text-align:center;margin:0 auto 30px;max-width:680px}.section-head .eyebrow{margin-bottom:9px}.section-head h2{color:var(--navy);font-size:30px;margin:8px 0}.section-head p{color:var(--muted);margin:0}.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.feature-card,.college-card,.panel,.subject-card{background:white;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 6px 20px rgba(16,43,85,.045)}.feature-card{padding:22px}.feature-icon{width:48px;height:48px;display:grid;place-items:center;background:#eaf4ff;color:var(--blue);border-radius:15px;font-size:24px;margin-bottom:13px}.feature-card h3{margin:0 0 5px;color:var(--navy);font-size:17px}.feature-card p{margin:0;color:var(--muted);font-size:14px}.college-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.college-card{padding:23px;transition:.2s;cursor:pointer;text-align:right;width:100%;color:inherit}.college-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd8f1}.college-top{display:flex;align-items:center;justify-content:space-between}.college-icon{height:56px;width:56px;border-radius:17px;display:grid;place-items:center;font-size:27px;background:linear-gradient(135deg,#eaf4ff,#d8eaff)}.arrow{color:var(--blue);font-size:22px}.college-card h3{margin:16px 0 4px;color:var(--navy);font-size:20px}.college-card p{margin:0;color:var(--muted);font-size:14px}.college-meta{display:inline-block;margin-top:13px;padding:5px 10px;border-radius:50px;background:#f0f6fd;color:#48617f;font-size:12px;font-weight:700}
+.content-area{min-height:55vh;padding:35px 0 60px}.breadcrumbs{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:#7a8799;font-size:13px;margin-bottom:18px}.breadcrumbs button{border:0;background:none;padding:0;color:var(--blue);font-weight:700}.page-title{display:flex;justify-content:space-between;align-items:flex-end;gap:15px;margin-bottom:24px}.page-title h1{margin:0;color:var(--navy);font-size:clamp(25px,3vw,34px)}.page-title p{margin:5px 0 0;color:var(--muted)}.search-box{width:min(320px,100%);padding:12px 15px;border-radius:13px;border:1px solid #d7e1ed;background:white;outline:none}.search-box:focus,.field:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1769aa18}.list-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.list-card{border:1px solid var(--line);background:white;border-radius:18px;padding:19px;text-align:right;cursor:pointer;transition:.2s}.list-card:hover{border-color:#aac9e8;transform:translateY(-2px);box-shadow:var(--shadow)}.list-card h3{margin:0 0 5px;color:var(--navy)}.list-card p{margin:0;color:var(--muted);font-size:13px}.tag{display:inline-block;background:#edf5ff;color:#2b6eaa;border-radius:30px;padding:4px 10px;font-size:12px;font-weight:700;margin-top:12px}.info-note{margin-top:20px;padding:14px 17px;background:#fff8e9;border:1px solid #f1dfb8;color:#755b29;border-radius:14px;font-size:13px}.panel{padding:23px}.subject-layout{display:grid;grid-template-columns:1fr 310px;gap:18px}.subject-card{padding:22px}.subject-card h2{margin:0 0 5px;color:var(--navy)}.subject-card p{color:var(--muted);margin:0 0 18px}.resource-links{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.resource-link{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);background:#f4f8fd;border:1px solid #e4edf7;border-radius:13px;padding:12px;font-weight:700;font-size:14px}.resource-link:hover{background:#eaf4ff;border-color:#c4ddf6}.resource-link span{font-size:19px}.side-panel h3{margin:0 0 10px;color:var(--navy)}.side-panel p{font-size:13px;color:var(--muted)}.field{width:100%;border:1px solid #d9e3ef;border-radius:11px;padding:11px 12px;background:white;outline:none;margin:5px 0 10px}.small-btn{border:0;background:var(--navy);color:white;border-radius:10px;padding:10px 13px;font-weight:700}.material-list{display:grid;gap:8px;margin-top:14px}.material-item{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#f6f9fd;border-radius:10px;padding:9px 11px;font-size:13px}.material-item a{color:var(--blue);font-weight:700}.delete-btn{border:0;color:#a23d3d;background:#ffeded;border-radius:8px;padding:4px 8px}.empty{padding:28px;text-align:center;border:1px dashed #cbd8e6;border-radius:16px;color:var(--muted);background:#fff}
+.dedication-wrap{padding:55px 0 70px;background:radial-gradient(circle at 80% 0,#e4f1ff,transparent 40%),linear-gradient(135deg,#f8fbff,#eaf2fb);min-height:72vh}.dedication-card{max-width:900px;margin:auto;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:26px;padding:35px 28px;text-align:center}.dedication-card h1{color:var(--navy);margin:4px 0 8px}.dedication-card>p{color:var(--muted);margin:0 auto 23px;max-width:650px}.dedication-label{display:inline-block;color:#8b6828;background:#fff6df;border:1px solid #f0dfb5;padding:7px 15px;border-radius:30px;font-weight:800;font-size:13px}.ticker{overflow:hidden;border:1px solid #d3e2f2;background:linear-gradient(90deg,#102b55,#1d568e);border-radius:17px;padding:17px 0;margin:18px 0;color:white;box-shadow:0 10px 24px #102b5525}.ticker-track{display:flex;width:max-content;animation:scrollTicker 32s linear infinite}.ticker-group{display:flex;align-items:center;gap:38px;padding-left:38px;white-space:nowrap;font-weight:800;font-size:17px}.ticker-group span:before{content:"✦";color:#f2ca77;margin-left:11px}.ticker:hover .ticker-track{animation-play-state:paused}@keyframes scrollTicker{from{transform:translateX(0)}to{transform:translateX(-50%)}}.dedication-names{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:25px auto;max-width:680px}.name-item{background:#f5f8fc;border:1px solid #e5ecf4;border-radius:13px;padding:12px;font-weight:700;color:var(--navy)}.name-item small{display:block;color:#8b6828;font-weight:600;margin-top:3px}.prayer{color:#64738a;font-size:15px;margin-top:20px!important}.founder{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);color:#66758b;font-size:13px}.founder strong{display:block;color:var(--navy);font-size:18px;margin-top:5px}
+.site-footer{background:#0d2344;color:#d6e1f0;padding:35px 0 20px}.footer-inner{display:flex;justify-content:space-between;gap:25px;align-items:center;flex-wrap:wrap}.footer-brand{font-size:23px;font-weight:800;color:white}.site-footer p{margin:5px 0;color:#b9c9dc;font-size:13px}.footer-links{display:flex;gap:15px;flex-wrap:wrap}.footer-links button{border:0;background:transparent;color:#e3edf8;text-decoration:underline;text-underline-offset:4px}.copyright{text-align:center;border-top:1px solid #ffffff20;margin-top:24px;padding-top:16px;color:#9eb1ca;font-size:12px}.hidden{display:none!important}.back-top{margin-top:18px}.toast{position:fixed;bottom:20px;left:20px;z-index:50;background:#102b55;color:white;padding:12px 17px;border-radius:12px;box-shadow:var(--shadow);opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translateY(0)}
+@media(max-width:900px){.hero-inner{grid-template-columns:1fr}.hero-visual{min-height:260px}.feature-grid{grid-template-columns:repeat(2,1fr)}.college-grid,.list-grid{grid-template-columns:repeat(2,1fr)}.subject-layout{grid-template-columns:1fr}}
+@media(max-width:620px){.nav{height:66px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:66px;right:0;left:0;background:white;border-bottom:1px solid var(--line);padding:12px 4%;flex-direction:column;align-items:stretch}.nav-links.open{display:flex}.nav-links button{text-align:right}.nav-cta{width:100%}.hero{padding:38px 0}.hero h1{font-size:35px}.hero-visual{min-height:220px}.section{padding:40px 0}.feature-grid,.college-grid,.list-grid{grid-template-columns:1fr}.page-title{align-items:stretch;flex-direction:column}.search-box{width:100%}.resource-links{grid-template-columns:1fr}.dedication-card{padding:25px 15px}.dedication-names{grid-template-columns:1fr}.ticker-group{font-size:15px}.footer-inner{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="#home" aria-label="جامعتي - الصفحة الرئيسية"><span class="brand-mark">🎓</span><span>جامعتي</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <button data-page="home">الرئيسية</button>
+      <button data-page="colleges">الكليات والتخصصات</button>
+      <button data-scroll="features">مميزات المنصة</button>
+      <button class="nav-cta" data-page="colleges">ابدأ رحلتك</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <section id="homePage">
+    <div class="hero">
+      <div class="container hero-inner">
+        <div>
+          <span class="eyebrow">✦ منصتك التعليمية في مكان واحد</span>
+          <h1>رحلتك الجامعية<br><span>تبدأ من هنا</span></h1>
+          <p>نظّم دراستك، وتصفّح كلياتك وتخصصاتك وموادك الدراسية، واجمع الكتب والمحاضرات والفيديوهات في مكان واحد.</p>
+          <div class="hero-actions"><button class="primary-btn" data-page="colleges">استكشف الكليات ←</button><button class="secondary-btn" data-scroll="features">اكتشف المنصة</button></div>
+        </div>
+        <div class="hero-visual" role="img" aria-label="مبنى جامعي"><div class="floating-chip">📚 تعلّم • نظّم • تقدّم</div><div class="visual-note"><strong>كل ما تحتاجه لدراستك</strong><small>من أول سنة جامعية حتى التخرج</small></div></div>
+      </div>
+    </div>
+    <section class="section" id="features">
+      <div class="container"><div class="section-head"><span class="eyebrow">ماذا ستجد هنا؟</span><h2>كل أدوات دراستك في مكان واحد</h2><p>انتقل من كليتك إلى تخصصك، ثم السنة والفصل والمادة بسهولة.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card"><div class="feature-icon">📚</div><h3>كتب ومراجع</h3><p>روابط للبحث عن الكتب والمراجع المناسبة لكل مادة.</p></article>
+          <article class="feature-card"><div class="feature-icon">🎥</div><h3>محاضرات وفيديوهات</h3><p>انتقل مباشرة إلى نتائج المحاضرات والشروحات.</p></article>
+          <article class="feature-card"><div class="feature-icon">🗂️</div><h3>ملفاتك الدراسية</h3><p>أضف روابط وملفات PDF واحفظها في متصفحك.</p></article>
+          <article class="feature-card"><div class="feature-icon">🧭</div><h3>مسارك الجامعي</h3><p>ترتيب واضح للكليات والتخصصات والسنوات والفصول.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section" style="background:#edf4fb">
+      <div class="container"><div class="section-head"><span class="eyebrow">ابدأ الآن</span><h2>اختر كليتك</h2><p>اضغط على أي كلية لعرض تخصصاتها والسنوات الدراسية.</p></div><div class="college-grid" id="homeCollegeGrid"></div><div style="text-align:center;margin-top:25px"><button class="primary-btn" data-page="colleges">عرض جميع الكليات</button></div></div>
+    </section>
+  </section>
+  <section id="appPage" class="content-area hidden"><div class="container" id="appContent"></div></section>
+  <section id="dedicationPage" class="dedication-wrap hidden"><div class="container"><div class="dedication-card">
+    <span class="dedication-label">إهداء ووفاء</span><h1>صفحة الإهداء</h1><p>وفاءً وذكرى لأحبابٍ غابوا عن أعيننا، وبقي أثرهم في قلوبنا.</p>
+    <h3 style="color:var(--navy);margin-bottom:6px">إلى روح الحاج أحمد السيد عبد الرازق</h3>
+    <p style="margin-bottom:12px">رحمه الله وغفر له وأسكنه فسيح جناته.</p>
+    <h3 style="color:var(--navy);margin:22px 0 8px">وإلى أرواح شهداء عائلتي الأحباء</h3>
+    <div class="ticker" aria-label="أسماء شهداء العائلة تتحرك بشكل متكرر"><div class="ticker-track">
+      <div class="ticker-group"><span>وجدان خالد عبد الرازق — أمي الغالية</span><span>أدهم سيد عبد الرازق — أخي</span><span>أميرة سيد عبد الرازق — أختي</span><span>أمل سيد عبد الرازق — أختي</span><span>باسل أحمد عبد الرازق — عمي</span><span>مهدي أحمد عبد الرازق — عمي</span></div>
+      <div class="ticker-group" aria-hidden="true"><span>وجدان خالد عبد الرازق — أمي الغالية</span><span>أدهم سيد عبد الرازق — أخي</span><span>أميرة سيد عبد الرازق — أختي</span><span>أمل سيد عبد الرازق — أختي</span><span>باسل أحمد عبد الرازق — عمي</span><span>مهدي أحمد عبد الرازق — عمي</span></div>
+    </div></div>
+    <div class="dedication-names">
+      <div class="name-item">وجدان خالد عبد الرازق<small>أمي الغالية</small></div><div class="name-item">أدهم سيد عبد الرازق<small>أخي</small></div>
+      <div class="name-item">أميرة سيد عبد الرازق<small>أختي</small></div><div class="name-item">أمل سيد عبد الرازق<small>أختي</small></div>
+      <div class="name-item">باسل أحمد عبد الرازق<small>عمي</small></div><div class="name-item">مهدي أحمد عبد الرازق<small>عمي</small></div>
+    </div>
+    <p class="prayer">اللهم ارحم من توفّى، وتقبّل الشهداء، واجمعهم في جنات النعيم.</p>
+    <div class="founder">مؤسس منصة جامعتي<strong>المهندس أحمد سيد أحمد عبد الرازق</strong></div>
+  </div></div></section>
+</main>
+<footer class="site-footer"><div class="container"><div class="footer-inner"><div><div class="footer-brand">🎓 جامعتي</div><p>رحلتك الجامعية تبدأ من هنا.</p></div><div class="footer-links"><button data-page="home">الرئيسية</button><button data-page="colleges">الكليات</button><button data-page="dedication">صفحة الإهداء</button></div></div><div class="copyright">© <span id="yearNow"></span> جامعتي — جميع الحقوق محفوظة</div></div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+// إنشاء بيانات التخصصات من قوائم قابلة للتعديل
+const makePrograms=(group,rows)=>rows.map(([id,name,years,subjectGroup])=>({
+ id,name,years,group:subjectGroup||group,desc:`برنامج ${name} — خطة إرشادية قابلة للتعديل حسب الجامعة`
+}));
+const colleges=[
+ {id:'medicine',name:'كلية الطب والعلوم الطبية',icon:'🩺',desc:'الطب والعلوم الصحية والمهن الطبية المساندة',programs:makePrograms('medicine',[
+  ['medicine-general','الطب البشري',6],
+  ['dentistry','طب وجراحة الفم والأسنان',5,'dentistry'],
+  ['pharmacy','الصيدلة',5,'pharmacy'],
+  ['medical-laboratory','علوم المختبرات الطبية والتحاليل',4,'science'],
+  ['radiology-imaging','الأشعة والتصوير الطبي',4,'allied'],
+  ['physiotherapy','العلاج الطبيعي',4,'allied'],
+  ['occupational-therapy','العلاج الوظيفي',4,'allied'],
+  ['speech-language','علاج النطق واللغة',4,'allied'],
+  ['nutrition-dietetics','التغذية العلاجية والحميات',4,'allied'],
+  ['public-health','الصحة العامة',4,'allied'],
+  ['optometry','البصريات',4,'allied'],
+  ['anesthesia-technology','تكنولوجيا التخدير والإنعاش',4,'allied'],
+  ['emergency-medical','الخدمات الطبية الطارئة',4,'allied'],
+  ['respiratory-therapy','العلاج التنفسي',4,'allied'],
+  ['health-informatics','المعلوماتية الصحية',4,'allied'],
+  ['medical-equipment','الأجهزة الطبية',4,'allied']
+ ])},
+ {id:'nursing',name:'كلية التمريض',icon:'➕',desc:'برامج التمريض والقبالة ورعاية المرضى',programs:makePrograms('nursing',[
+  ['nursing-general','التمريض العام',4],
+  ['midwifery','القبالة والتوليد',4],
+  ['adult-nursing','تمريض البالغين',4],
+  ['pediatric-nursing','تمريض الأطفال',4],
+  ['maternity-nursing','تمريض الأمومة وحديثي الولادة',4],
+  ['critical-care-nursing','تمريض العناية الحثيثة',4],
+  ['emergency-nursing','تمريض الطوارئ والحوادث',4],
+  ['mental-health-nursing','تمريض الصحة النفسية',4],
+  ['community-nursing','تمريض صحة المجتمع',4],
+  ['geriatric-nursing','تمريض كبار السن',4],
+  ['oncology-nursing','تمريض الأورام',4],
+  ['surgical-nursing','تمريض الجراحة',4]
+ ])},
+ {id:'business',name:'كلية الإدارة والأعمال',icon:'📊',desc:'الإدارة والاقتصاد والمحاسبة والتمويل والتسويق',programs:makePrograms('business',[
+  ['business-admin','إدارة الأعمال',4],
+  ['accounting','المحاسبة',4],
+  ['finance','التمويل والمصارف',4],
+  ['marketing','التسويق',4],
+  ['economics','الاقتصاد',4],
+  ['management-information-systems','نظم المعلومات الإدارية',4],
+  ['human-resources','إدارة الموارد البشرية',4],
+  ['public-administration','الإدارة العامة',4],
+  ['international-business','الأعمال الدولية',4],
+  ['logistics','إدارة سلاسل التوريد والخدمات اللوجستية',4],
+  ['entrepreneurship','ريادة الأعمال والابتكار',4],
+  ['e-commerce','التجارة الإلكترونية',4],
+  ['project-management','إدارة المشاريع',4],
+  ['insurance-risk','التأمين وإدارة المخاطر',4],
+  ['tourism-hospitality','إدارة السياحة والفنادق',4],
+  ['business-analytics','تحليل الأعمال',4],
+  ['fintech','التكنولوجيا المالية',4]
+ ])},
+ {id:'it',name:'كلية تكنولوجيا المعلومات',icon:'💻',desc:'الحوسبة والبرمجة والبيانات والشبكات والتقنيات الحديثة',programs:makePrograms('it',[
+  ['computer-science','علوم الحاسوب',4],
+  ['software','هندسة البرمجيات',4],
+  ['information-technology','تكنولوجيا المعلومات',4],
+  ['information-systems','نظم المعلومات الحاسوبية',4],
+  ['cyber','الأمن السيبراني',4],
+  ['networks','شبكات الحاسوب',4],
+  ['artificial-intelligence','الذكاء الاصطناعي',4],
+  ['data-science','علم البيانات',4],
+  ['cloud-computing','الحوسبة السحابية',4],
+  ['web-development','تطوير الويب وتطبيقات الإنترنت',4],
+  ['mobile-development','تطوير تطبيقات الهواتف الذكية',4],
+  ['game-development','تطوير وبرمجة الألعاب',4],
+  ['multimedia','الوسائط المتعددة والرسوم الحاسوبية',4],
+  ['database-systems','إدارة قواعد البيانات',4],
+  ['internet-of-things','إنترنت الأشياء',4],
+  ['machine-learning','تعلم الآلة',4],
+  ['digital-forensics','الأدلة الجنائية الرقمية',4],
+  ['network-security','أمن الشبكات',4]
+ ])},
+ {id:'engineering',name:'كلية الهندسة',icon:'📐',desc:'التخصصات الهندسية والتصميم والتطبيقات الصناعية',programs:makePrograms('engineering',[
+  ['civil','الهندسة المدنية',5],
+  ['architecture','الهندسة المعمارية',5],
+  ['electrical','الهندسة الكهربائية',5],
+  ['electronics','هندسة الإلكترونيات',5],
+  ['communications','هندسة الاتصالات',5],
+  ['mechanical','الهندسة الميكانيكية',5],
+  ['mechatronics','هندسة الميكاترونكس',5],
+  ['industrial','الهندسة الصناعية',5],
+  ['chemical','الهندسة الكيميائية',5],
+  ['biomedical','الهندسة الطبية الحيوية',5],
+  ['environmental','الهندسة البيئية',5],
+  ['renewable-energy','هندسة الطاقة المتجددة',5],
+  ['computer-engineering','هندسة الحاسوب',5],
+  ['aerospace','هندسة الطيران والفضاء',5],
+  ['petroleum','هندسة النفط والغاز',5],
+  ['materials','هندسة المواد والمعادن',5],
+  ['geomatics','هندسة المساحة والجيوماتكس',5],
+  ['water-resources','هندسة المياه والموارد المائية',5],
+  ['transportation','هندسة النقل والمواصلات',5],
+  ['construction-management','إدارة التشييد والإنشاءات',5],
+  ['control-automation','هندسة التحكم والأتمتة',5],
+  ['marine','الهندسة البحرية',5],
+  ['nuclear','الهندسة النووية',5],
+  ['agricultural','الهندسة الزراعية',5]
+ ])}
+];
+const subjectBanks={
+ medicine:[
+  ['الأحياء الطبية','الكيمياء العامة','الفيزياء الطبية','المصطلحات الطبية'],
+  ['التشريح','علم وظائف الأعضاء','الكيمياء الحيوية','علم الأنسجة'],
+  ['علم الأمراض','علم الأدوية','الأحياء الدقيقة','المناعة'],
+  ['الطب الباطني','الجراحة العامة','طب الأطفال','النسائية والتوليد'],
+  ['طب الأسرة','طب الطوارئ','الأمراض السريرية','الصحة العامة'],
+  ['التدريب السريري','الأخلاقيات الطبية','مراجعة سريرية','التدريب العملي']
+ ],
+ dentistry:[
+  ['أحياء عامة','كيمياء عامة','فيزياء طبية','مصطلحات طبية'],
+  ['تشريح الرأس والعنق','علم الأنسجة','مواد سنية','تشريح الأسنان'],
+  ['أمراض الفم','علاج تحفظي','أشعة الفم','أدوية الأسنان'],
+  ['جراحة الفم','علاج الجذور','تقويم الأسنان','طب أسنان الأطفال'],
+  ['تركيبات سنية','طب اللثة','طب أسنان المجتمع','تدريب سريري']
+ ],
+ pharmacy:[
+  ['كيمياء عامة','أحياء عامة','فيزياء صيدلانية','رياضيات صيدلانية'],
+  ['كيمياء عضوية','تشريح ووظائف أعضاء','كيمياء تحليلية','كيمياء حيوية'],
+  ['علم الأدوية','الصيدلانيات','العقاقير الطبية','الأحياء الدقيقة'],
+  ['العلاجيات','الصيدلة السريرية','السموم','التكنولوجيا الصيدلانية'],
+  ['صيدلة المستشفيات','التداخلات الدوائية','التشريعات الصيدلانية','تدريب صيدلاني']
+ ],
+ science:[
+  ['أحياء عامة','كيمياء عامة','فيزياء عامة','رياضيات حيوية'],
+  ['كيمياء حيوية','أحياء دقيقة','علم الخلية','مناعة عامة'],
+  ['علم الدم','طفيليات','كيمياء سريرية','أجهزة مختبرية'],
+  ['أمراض سريرية','بنوك الدم','ضبط الجودة','تدريب مختبري']
+ ],
+ allied:[
+  ['أحياء عامة','كيمياء عامة','تشريح ووظائف أعضاء','مصطلحات طبية'],
+  ['أساسيات التخصص','علم الأمراض','علم الأدوية','مهارات سريرية'],
+  ['تقييم الحالات','التطبيقات العلاجية','أجهزة وتقنيات طبية','بحث علمي'],
+  ['تدريب عملي','أخلاقيات المهنة','إدارة الخدمات الصحية','مشروع التخرج']
+ ],
+ nursing:[
+  ['أساسيات التمريض','الأحياء العامة','التشريح ووظائف الأعضاء','الكيمياء الحيوية'],
+  ['تمريض البالغين','التغذية الصحية','علم الأدوية','التواصل العلاجي'],
+  ['تمريض الأطفال','تمريض الأمومة','الصحة النفسية','تمريض المجتمع'],
+  ['الإدارة التمريضية','البحث العلمي','أخلاقيات المهنة','التدريب السريري']
+ ],
+ business:[
+  ['مبادئ الإدارة','مبادئ المحاسبة','الاقتصاد الجزئي','رياضيات الأعمال'],
+  ['إدارة التسويق','السلوك التنظيمي','الإحصاء','الاقتصاد الكلي'],
+  ['إدارة الموارد البشرية','الإدارة المالية','نظم المعلومات الإدارية','بحوث العمليات'],
+  ['التخطيط الاستراتيجي','إدارة المشاريع','القانون التجاري','مشروع التخرج']
+ ],
+ it:[
+  ['مقدمة في الحوسبة','الرياضيات المتقطعة','مبادئ البرمجة','مهارات الحاسوب'],
+  ['برمجة الكائنات','هياكل البيانات','قواعد البيانات','الرياضيات للحوسبة'],
+  ['أنظمة التشغيل','شبكات الحاسوب','هندسة البرمجيات','تحليل وتصميم الأنظمة'],
+  ['أمن المعلومات','الذكاء الاصطناعي','مشروع تطبيقي','مشروع التخرج']
+ ],
+ engineering:[
+  ['رياضيات هندسية 1','فيزياء عامة','رسم هندسي','مقدمة في التخصص'],
+  ['رياضيات هندسية 2','ميكانيكا هندسية','مواد هندسية','برمجة هندسية'],
+  ['تحليل هندسي','مختبر التخصص','احتمالات وإحصاء','تصميم هندسي'],
+  ['تطبيقات تخصصية','إدارة مشاريع','تصميم متقدم','مختبرات متقدمة'],
+  ['مشروع تصميم','تدريب ميداني','أخلاقيات الهندسة','مشروع التخرج']
+ ]
+};
+const appState={page:'home',college:null,program:null,year:1,semester:1,subject:null,query:''};
+const CUSTOM_KEY='jameati_custom_materials_v1';
+function getCustom(){try{return JSON.parse(localStorage.getItem(CUSTOM_KEY)||'{}')}catch{return {}}}
+function saveCustom(data){localStorage.setItem(CUSTOM_KEY,JSON.stringify(data))}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function collegeCard(c){return `<button class="college-card" data-college="${c.id}"><div class="college-top"><span class="college-icon">${c.icon}</span><span class="arrow">←</span></div><h3>${c.name}</h3><p>${c.desc}</p><span class="college-meta">${c.programs.length} تخصصات</span></button>`}
+function renderHomeCards(){document.getElementById('homeCollegeGrid').innerHTML=colleges.map(collegeCard).join('')}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(showToast.timer);showToast.timer=setTimeout(()=>t.classList.remove('show'),2600)}
+function setPage(page){appState.page=page;document.getElementById('homePage').classList.toggle('hidden',page!=='home');document.getElementById('appPage').classList.toggle('hidden',page!=='app');document.getElementById('dedicationPage').classList.toggle('hidden',page!=='dedication');document.getElementById('navLinks').classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});if(page==='app')renderApp()}
+function openCollege(id){appState.college=colleges.find(c=>c.id===id);appState.program=null;appState.year=0;appState.semester=0;appState.subject=null;appState.query='';setPage('app')}
+function openProgram(programId){appState.program=appState.college.programs.find(p=>p.id===programId);appState.year=0;appState.semester=0;appState.subject=null;appState.query='';setPage('app')}
+function breadcrumb(items){return `<div class="breadcrumbs"><button data-page="home">الرئيسية</button><span>‹</span><button data-page="colleges">الكليات</button>${items.map(x=>`<span>‹</span>${x}`).join('')}</div>`}
+function renderApp(){const root=document.getElementById('appContent');if(!appState.college){root.innerHTML=`${breadcrumb([])}<div class="page-title"><div><h1>الكليات والتخصصات</h1><p>اختر الكلية التي تدرس فيها لتظهر لك التخصصات المتاحة.</p></div><input class="search-box" id="collegeSearch" placeholder="ابحث عن كلية..."></div><div class="college-grid" id="collegeGrid">${colleges.map(collegeCard).join('')}</div>`;return}
+ const c=appState.college;
+ if(!appState.program){root.innerHTML=`${breadcrumb([`<button data-college="${c.id}">${c.name}</button>`])}<div class="page-title"><div><h1>${c.icon} ${c.name}</h1><p>اختر التخصص لعرض السنوات الدراسية والفصول.</p></div><input class="search-box" id="programSearch" placeholder="ابحث عن تخصص..."></div><div class="list-grid" id="programGrid">${c.programs.map(p=>`<button class="list-card" data-program="${p.id}"><h3>${p.name}</h3><p>${p.desc||'برنامج دراسي'}</p><span class="tag">${p.years} سنوات دراسية</span></button>`).join('')}</div><div class="info-note">تنبيه: هذه قائمة موسّعة للتعرّف على المجالات، وليست قائمة موحّدة لكل الجامعات. بعض المسارات الصحية والتمريضية قد تكون تخصصات دقيقة أو دراسات عليا وليست بكالوريوس مستقلًا في كل جامعة، كما تختلف مدة الدراسة والخطة حسب الجامعة والبلد.</div><button class="secondary-btn back-top" data-action="back-colleges">← العودة إلى الكليات</button>`;return}
+ const p=appState.program;
+ if(!appState.year){root.innerHTML=`${breadcrumb([`<button data-college="${c.id}">${c.name}</button>`,`<button data-program="${p.id}">${p.name}</button>`])}<div class="page-title"><div><h1>${p.name}</h1><p>اختر السنة الدراسية.</p></div></div><div class="list-grid">${Array.from({length:p.years},(_,i)=>`<button class="list-card" data-year="${i+1}"><h3>السنة ${i+1}</h3><p>الفصل الأول والفصل الثاني</p><span class="tag">${i===0?'السنة الأولى':`السنة ${i+1}`}</span></button>`).join('')}</div><button class="secondary-btn back-top" data-action="back-programs">← العودة إلى التخصصات</button>`;return}
+ const bank=subjectBanks[p.group]||subjectBanks.it;
+ if(!appState.semester){root.innerHTML=`${breadcrumb([`<button data-college="${c.id}">${c.name}</button>`,`<button data-program="${p.id}">${p.name}</button>`,`السنة ${appState.year}`])}<div class="page-title"><div><h1>السنة ${appState.year} — ${p.name}</h1><p>اختر الفصل الدراسي.</p></div></div><div class="list-grid"><button class="list-card" data-semester="1"><h3>الفصل الأول</h3><p>المواد والمحاضرات والمراجع</p><span class="tag">الفصل الأول</span></button><button class="list-card" data-semester="2"><h3>الفصل الثاني</h3><p>المواد والمحاضرات والمراجع</p><span class="tag">الفصل الثاني</span></button></div><button class="secondary-btn back-top" data-action="back-years">← العودة إلى السنوات</button>`;return}
+ const courses=bank[(appState.year-1)%bank.length].map((name,i)=>({name,idx:i}));
+ if(!appState.subject){root.innerHTML=`${breadcrumb([`<button data-college="${c.id}">${c.name}</button>`,`<button data-program="${p.id}">${p.name}</button>`,`<button data-year="${appState.year}">السنة ${appState.year}</button>`,`الفصل ${appState.semester}`])}<div class="page-title"><div><h1>مواد الفصل ${appState.semester}</h1><p>${p.name} — السنة ${appState.year}</p></div><input class="search-box" id="subjectSearch" placeholder="ابحث عن مادة..."></div><div class="list-grid" id="subjectGrid">${courses.map((s,i)=>`<button class="list-card" data-subject="${i}"><h3>${s.name}</h3><p>الكتب والمحاضرات والفيديوهات والملفات</p><span class="tag">فتح المادة ←</span></button>`).join('')}</div><div class="info-note">المواد المعروضة نماذج أولية للتجربة وليست خطة دراسية رسمية. عدّلها لتطابق الخطة المعتمدة في جامعتك.</div><button class="secondary-btn back-top" data-action="back-semesters">← العودة إلى الفصول</button>`;return}
+ const subject=courses[appState.subject.idx];renderSubject(root,c,p,subject)
+}
+function renderSubject(root,c,p,subject){const key=[p.id,appState.year,appState.semester,subject.name].join('|');const custom=getCustom()[key]||[];const q=encodeURIComponent(subject.name+' '+p.name+' محاضرات');const book=encodeURIComponent(subject.name+' كتاب pdf');const video=encodeURIComponent(subject.name+' شرح');const refs=encodeURIComponent(subject.name+' '+p.name+' مرجع');root.innerHTML=`${breadcrumb([`<button data-college="${c.id}">${c.name}</button>`,`<button data-program="${p.id}">${p.name}</button>`,`<button data-year="${appState.year}">السنة ${appState.year}</button>`,`<button data-semester="${appState.semester}">الفصل ${appState.semester}</button>`,subject.name])}<div class="page-title"><div><h1>${subject.name}</h1><p>${p.name} • السنة ${appState.year} • الفصل ${appState.semester}</p></div></div><div class="subject-layout"><section class="subject-card"><h2>مصادر التعلّم</h2><p>روابط بحث جاهزة تساعدك في العثور على مصادر المادة. راجع جودة المصدر وحقوق استخدامه.</p><div class="resource-links"><a class="resource-link" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${video}"><span>🎥</span> فيديوهات وشروحات</a><a class="resource-link" target="_blank" rel="noopener" href="https://www.google.com/search?q=${book}"><span>📘</span> البحث عن كتب PDF</a><a class="resource-link" target="_blank" rel="noopener" href="https://scholar.google.com/scholar?q=${refs}"><span>🎓</span> مراجع وأبحاث</a><a class="resource-link" target="_blank" rel="noopener" href="https://www.google.com/search?q=${q}"><span>📝</span> محاضرات وملخصات</a></div><div style="margin-top:24px"><h3 style="color:var(--navy)">ملفاتي وروابطي المضافة</h3><div class="material-list" id="materialList">${custom.length?custom.map((m,i)=>materialHTML(m,i)).join(''):'<div class="empty">لم تضف أي مصادر لهذه المادة بعد.</div>'}</div></div></section><aside class="panel side-panel"><h3>أضف مصدرًا للمادة</h3><label for="materialName">اسم المصدر</label><input class="field" id="materialName" placeholder="مثال: محاضرة الأسبوع الأول"><label for="materialUrl">رابط المصدر</label><input class="field" id="materialUrl" type="url" placeholder="https://..."><button class="small-btn" data-action="add-material">إضافة الرابط</button><hr style="border:0;border-top:1px solid var(--line);margin:18px 0"><h3>إضافة ملف PDF</h3><input class="field" id="pdfFile" type="file" accept="application/pdf"><button class="small-btn" data-action="add-pdf">حفظ الملف في هذا المتصفح</button><p>الملفات المضافة تُحفظ محليًا في هذا المتصفح فقط، ولا تظهر تلقائيًا للطلاب الآخرين عند نشر الموقع.</p><button class="secondary-btn" style="width:100%;margin-top:8px" data-action="back-subjects">العودة إلى المواد</button></aside></div>`}
+function materialHTML(m,i){return `<div class="material-item"><span>${m.type==='pdf'?'📄':'🔗'} ${esc(m.name)}</span>${m.type==='pdf'?`<button class="small-btn" data-open-pdf="${i}">فتح</button>`:`<a href="${esc(m.url)}" target="_blank" rel="noopener">فتح</a>`}<button class="delete-btn" data-delete-material="${i}" aria-label="حذف">حذف</button></div>`}
+function getSubjectKey(){const bank=subjectBanks[appState.program.group]||subjectBanks.it;const title=bank[(appState.year-1)%bank.length][appState.subject.idx];return [appState.program.id,appState.year,appState.semester,title].join('|')}
+function currentCourseTitle(){const bank=subjectBanks[appState.program.group]||subjectBanks.it;return bank[(appState.year-1)%bank.length][appState.subject.idx]}
+document.addEventListener('click',async e=>{
+ const pageBtn=e.target.closest('[data-page]');if(pageBtn){const pg=pageBtn.dataset.page;if(pg==='colleges'){appState.college=null;appState.program=null;appState.year=0;appState.semester=0;appState.subject=null;setPage('app')}else if(pg==='dedication')setPage('dedication');else setPage('home');return}
+ const scrollBtn=e.target.closest('[data-scroll]');if(scrollBtn){document.getElementById(scrollBtn.dataset.scroll)?.scrollIntoView({behavior:'smooth'});return}
+ const col=e.target.closest('[data-college]');if(col){openCollege(col.dataset.college);return}
+ const pro=e.target.closest('[data-program]');if(pro){if(!appState.college){return}openProgram(pro.dataset.program);return}
+ const yr=e.target.closest('[data-year]');if(yr){appState.year=Number(yr.dataset.year);appState.semester=0;appState.subject=null;renderApp();return}
+ const sem=e.target.closest('[data-semester]');if(sem){appState.semester=Number(sem.dataset.semester);appState.subject=null;renderApp();return}
+ const subj=e.target.closest('[data-subject]');if(subj){appState.subject={idx:Number(subj.dataset.subject)};renderApp();return}
+ const action=e.target.closest('[data-action]')?.dataset.action;if(action){if(action==='back-colleges'){appState.college=null;appState.program=null;appState.year=0;appState.semester=0;appState.subject=null}else if(action==='back-programs'){appState.program=null;appState.year=0;appState.semester=0;appState.subject=null}else if(action==='back-years'){appState.year=0;appState.semester=0;appState.subject=null}else if(action==='back-semesters'){appState.semester=0;appState.subject=null}else if(action==='back-subjects'){appState.subject=null}else if(action==='add-material'){addMaterial()}else if(action==='add-pdf'){await addPDF()}renderApp();return}
+ const del=e.target.closest('[data-delete-material]');if(del){const data=getCustom(),list=data[getSubjectKey()]||[];list.splice(Number(del.dataset.deleteMaterial),1);data[getSubjectKey()]=list;saveCustom(data);renderApp();showToast('تم حذف المصدر');return}
+ const open=e.target.closest('[data-open-pdf]');if(open){const list=getCustom()[getSubjectKey()]||[];const item=list[Number(open.dataset.openPdf)];if(item?.blobKey){const blob=await dbGet(item.blobKey);if(blob){const url=URL.createObjectURL(blob);window.open(url,'_blank','noopener');setTimeout(()=>URL.revokeObjectURL(url),60000)}}return}
+});
+function addMaterial(){const name=document.getElementById('materialName')?.value.trim();const url=document.getElementById('materialUrl')?.value.trim();if(!name||!url){showToast('اكتب اسم المصدر والرابط أولًا');return}try{const u=new URL(url);if(!['http:','https:'].includes(u.protocol))throw Error();}catch{showToast('أدخل رابطًا صحيحًا يبدأ بـ https://');return}const data=getCustom();data[getSubjectKey()]??=[];data[getSubjectKey()].push({name,url,type:'link'});saveCustom(data);showToast('تمت إضافة الرابط')}
+let dbPromise;function openDB(){if(!('indexedDB'in window))return Promise.reject(Error('IndexedDB غير متاح'));if(dbPromise)return dbPromise;dbPromise=new Promise((resolve,reject)=>{const req=indexedDB.open('JameatiFilesDB',1);req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('pdfs'))req.result.createObjectStore('pdfs')};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)});return dbPromise}
+async function dbPut(key,value){const db=await openDB();return new Promise((res,rej)=>{const tx=db.transaction('pdfs','readwrite');tx.objectStore('pdfs').put(value,key);tx.oncomplete=()=>res();tx.onerror=()=>rej(tx.error)})}
+async function dbGet(key){const db=await openDB();return new Promise((res,rej)=>{const req=db.transaction('pdfs','readonly').objectStore('pdfs').get(key);req.onsuccess=()=>res(req.result);req.onerror=()=>rej(req.error)})}
+async function addPDF(){const input=document.getElementById('pdfFile');const file=input?.files?.[0];if(!file){showToast('اختر ملف PDF أولًا');return}if(file.type!=='application/pdf'){showToast('الملف يجب أن يكون بصيغة PDF');return}if(file.size>20*1024*1024){showToast('حجم الملف أكبر من 20 ميغابايت');return}try{const key='pdf_'+Date.now()+'_'+Math.random().toString(36).slice(2,8);await dbPut(key,file);const data=getCustom();data[getSubjectKey()]??=[];data[getSubjectKey()].push({name:file.name,type:'pdf',blobKey:key});saveCustom(data);showToast('تم حفظ الملف في هذا المتصفح')}catch(err){showToast('تعذر حفظ الملف. قد تكون مساحة المتصفح غير كافية.')}}
+const menu=document.getElementById('menuToggle');menu.addEventListener('click',()=>document.getElementById('navLinks').classList.toggle('open'));
+document.addEventListener('input',e=>{if(e.target.id==='collegeSearch'){const q=e.target.value.trim().toLowerCase();document.querySelectorAll('#collegeGrid [data-college]').forEach(el=>el.classList.toggle('hidden',!el.textContent.toLowerCase().includes(q)))}if(e.target.id==='programSearch'){const q=e.target.value.trim().toLowerCase();document.querySelectorAll('#programGrid [data-program]').forEach(el=>el.classList.toggle('hidden',!el.textContent.toLowerCase().includes(q)))}if(e.target.id==='subjectSearch'){const q=e.target.value.trim().toLowerCase();document.querySelectorAll('#subjectGrid [data-subject]').forEach(el=>el.classList.toggle('hidden',!el.textContent.toLowerCase().includes(q)))}});
+document.getElementById('yearNow').textContent=new Date().getFullYear();
+renderHomeCards();
+</script>
+</body>
+</html>
